@@ -30,7 +30,7 @@ const midea = {
         {
           name: "Midea AC Split 0.5 PK Standar",
           desc: "AC split standar 1/2 PK, pendinginan efektif dan tahan lama.",
-          price: "Rp 3.350.000",
+          price: "Rp 3.400.000",
           oldPrice: "Rp 3.450.000",
           imgList: "img/Midea/ST.webp", // Image for list view
           imgDetail: "img/Midea/Dt.ST.webp", // Image for detail view
@@ -74,8 +74,8 @@ const midea = {
         {
           name: "Midea AC Split 1.5 PK Standar",
           desc: "AC split standar 1.5 PK, pendinginan efektif dan tahan lama.",
-          price: "Rp 4.800.000",
-          oldPrice: "Rp 4.000.000",
+          price: "Rp 5.100.000",
+          oldPrice: "Rp 5.000.000",
           imgList: "img/Midea/ST.webp", // Image for list view
           imgDetail: "img/Midea/Dt.ST.webp", // Image for detail view
           features: [

@@ -8,8 +8,8 @@ const gree = {
         {
           name: "Gree AC Split 0.5 PK Inverter",
           desc: "AC split inverter Gree 1/2 PK dengan teknologi hemat energi.",
-          price: "Rp 5.150.000",
-          oldPrice: "Rp 5.250.000",
+          price: "Rp 5.250.000",
+          oldPrice: "Rp 5.150.000",
           imgList: "img/gree/F5.png", // Image for list view
           imgDetail: "img/gree/d.f5s.jpeg", // Image for detail view
           features: [
@@ -31,7 +31,7 @@ const gree = {
         {
           name: "Gree AC Split 1 PK Inverter",
           desc: "AC split inverter Gree 1 PK, performa tinggi dan sangat efisien.",
-          price: "Rp 5.450.000",
+          price: "Rp 5.550.000",
           oldPrice: "Rp 5.550.000",
           imgList: "img/gree/F5.png", // Image for list view
           imgDetail: "img/gree/d.f5s.jpeg", // Image for detail view
@@ -55,8 +55,8 @@ const gree = {
         {
           name: "Gree AC Split 1.5 PK Inverter",
           desc: "AC split inverter Gree 1.5 PK dengan teknologi hemat energi.",
-          price: "Rp 6.550.000",
-          oldPrice: "Rp 6.350.000",
+          price: "Rp 6.750.000",
+          oldPrice: "Rp 6.650.000",
           imgList: "img/gree/F5.png", // Image for list view
           imgDetail: "img/gree/d.f5s.jpeg", // Image for detail view
           features: [
@@ -106,8 +106,8 @@ const gree = {
         {
           name: "Gree AC Split 0.5 PK Low Watt",
           desc: "AC split Gree 1/2 PK hemat daya, cocok untuk penghematan listrik.",
-          price: "Rp 4.500.000",
-          oldPrice: "Rp 4.600.000",
+          price: "Rp 4.600.000",
+          oldPrice: "Rp 4.700.000",
           imgList: "img/gree/C3.png", // Image for list view
           imgDetail: "img/gree/d.c3s.jpeg", // Image for detail view
           features: [
@@ -129,8 +129,8 @@ const gree = {
         {
           name: "Gree AC Split 0.7 PK Low Watt",
           desc: "AC split Gree 3/4 PK hemat daya, cocok untuk penghematan listrik.",
-          price: "Rp 4.700.000",
-          oldPrice: "Rp 4.800.000",
+          price: "Rp 4.800.000",
+          oldPrice: "Rp 4.900.000",
           imgList: "img/gree/C3.png", // Image for list view
           imgDetail: "img/gree/d.c3s.jpeg", // Image for detail view
           features: [
@@ -152,7 +152,7 @@ const gree = {
         {
           name: "Gree AC Split 1 PK Low Watt",
           desc: "AC split Gree 1 PK hemat daya, cocok untuk penghematan listrik.",
-          price: "Rp 4.900.000",
+          price: "Rp 5.000.000",
           oldPrice: "Rp 4.800.000",
           imgList: "img/gree/C3.png", // Image for list view
           imgDetail: "img/gree/d.c3s.jpeg", // Image for detail view
@@ -203,7 +203,7 @@ const gree = {
         {
           name: "Gree AC Split 0.7 PK Standar",
           desc: "AC split standar Gree 3/4 PK, pendinginan stabil dan kuat.",
-          price: "Rp 4.500.000",
+          price: "Rp 4.600.000",
           oldPrice: "Rp 4.550.000",
           imgList: "img/gree/N1.png", // Image for list view
           imgDetail: "img/gree/d.n1.jpeg", // Image for detail view
@@ -226,7 +226,7 @@ const gree = {
         {
           name: "Gree AC Split 1 PK Standar",
           desc: "AC split standar Gree 1 PK, pendinginan stabil dan kuat.",
-          price: "Rp 4.700.000",
+          price: "Rp 4.800.000",
           oldPrice: "Rp 4.750.000",
           imgList: "img/gree/N1.png", // Image for list view
           imgDetail: "img/gree/d.n1.jpeg", // Image for detail view
@@ -249,7 +249,7 @@ const gree = {
         {
           name: "Gree AC Split 1.5 PK Standar",
           desc: "AC split standar Gree 1.5 PK, pendinginan stabil dan kuat.",
-          price: "Rp 6.150.000",
+          price: "Rp 6.250.000",
           oldPrice: "Rp 5.999.000",
           imgList: "img/gree/N1.png", // Image for list view
           imgDetail: "img/gree/d.n1.jpeg", // Image for detail view
@@ -272,7 +272,7 @@ const gree = {
         {
           name: "Gree AC Split 2 PK Standar",
           desc: "AC split standar Gree 2 PK, pendinginan stabil dan kuat.",
-          price: "Rp 7.750.000",
+          price: "Rp 8.000.000",
           oldPrice: "Rp 7.650.000",
           imgList: "img/gree/N1.png", // Image for list view
           imgDetail: "img/gree/d.n1.jpeg", // Image for detail view

@@ -9,8 +9,8 @@ const daikin = {
         {
           name: "Daikin AC Split 0.5 PK Beta Inverter",
           desc: "AC split Daikin hemat energi 1/2 PK, cocok untuk kamar tidur atau ruang keluarga Sedang.",
-          price: "Rp 5.300.000",
-          oldPrice: "Rp 5.350.000",
+          price: "Rp 5.400.000",
+          oldPrice: "",
           imgList: "img/daikin/beta.webp", // Image for list view
           imgDetail: "img/daikin/Beta.png", // Image for detail view
           features: [
@@ -31,8 +31,8 @@ const daikin = {
         {
           name: "Daikin AC Split 0.7 PK Beta Inverter ",
           desc: "AC split Daikin inverter 3/4 PK bertenaga besar, pendinginan optimal untuk ruangan luas.",
-          price: "Rp 5.500.000",
-          oldPrice: "Rp 5.600.000",
+          price: "Rp 5.600.000",
+          oldPrice: "",
           imgList: "img/daikin/beta.webp", // Image for list view
           imgDetail: "img/daikin/Beta.png", // Image for detail view
           features: [
@@ -54,8 +54,8 @@ const daikin = {
         {
           name: "Daikin AC Split 1 PK Beta Inverter",
           desc: "AC split Daikin inverter 1 PK bertenaga besar, pendinginan optimal untuk ruangan Sedang.",
-          price: "Rp 5.800.000",
-          oldPrice: "Rp 5.850.000",
+          price: "Rp 5.850.000",
+          oldPrice: "",
           imgList: "img/daikin/beta.webp", // Image for list view
           imgDetail: "img/daikin/Beta.png", // Image for detail view
           features: [
@@ -77,8 +77,8 @@ const daikin = {
         {
           name: "Daikin AC Split 1.5 PK Beta Inverter",
           desc: "AC split Daikin inverter 1.5 PK bertenaga besar, pendinginan optimal untuk ruangan Sedang.",
-          price: "Rp 7.200.000",
-          oldPrice: "Rp 7.300.000",
+          price: "Rp 7.400.000",
+          oldPrice: "",
           imgList: "img/daikin/beta.webp", // Image for list view
           imgDetail: "img/daikin/Beta.png", // Image for detail view
           features: [
@@ -100,8 +100,8 @@ const daikin = {
         {
           name: "Daikin AC Split 2 PK Beta Inverter",
           desc: "AC split Daikin inverter 2 PK bertenaga besar, pendinginan optimal untuk ruangan Sedang.",
-          price: "Rp 9.450.000",
-          oldPrice: "Rp 9.550.000",
+          price: "Rp 9.500.000",
+          oldPrice: "",
           imgList: "img/daikin/beta.webp", // Image for list view
           imgDetail: "img/daikin/Beta.png", // Image for detail view
           features: [
@@ -172,8 +172,8 @@ const daikin = {
         {
           name: "Daikin AC Split 1.5 PK Standar",
           desc: "AC split standar dari Daikin 1.5 PK, pendinginan handal untuk ruangan sedang.",
-          price: "Rp 6.700.000",
-          oldPrice: "Rp 6.650.000",
+          price: "Rp 6.900.000",
+          oldPrice: "Rp 7.000.000",
           imgList: "img/daikin/sms.webp", // Image for list view
           imgDetail: "img/daikin/ind.png", // Image for detail view
           features: [
@@ -194,8 +194,8 @@ const daikin = {
         {
           name: "Daikin AC Split 2 PK Standar",
           desc: "AC split standar dari Daikin 2 PK, pendinginan handal untuk ruangan sedang.",
-          price: "Rp 8.600.000",
-          oldPrice: "Rp 8.550.000",
+          price: "Rp 8.700.000",
+          oldPrice: "Rp 8.850.000",
           imgList: "img/daikin/sms.webp", // Image for list view
           imgDetail: "img/daikin/ind.png", // Image for detail view
           features: [
@@ -221,8 +221,8 @@ const daikin = {
         {
           name: "Daikin AC Split 0.5 PK Alpha Inverter",
           desc: "AC split standar dari Daikin 1/2 PK, pendinginan handal untuk ruangan sedang.",
-          price: "Rp 6.700.000",
-          oldPrice: "Rp 6.850.000",
+          price: "Rp 7.000.000",
+          oldPrice: "Rp 7.050.000",
           imgList: "img/daikin/ftkh.webp", // Image for list view
           imgDetail: "img/daikin/Alpha.png", // Image for detail view
           features: [
@@ -243,8 +243,8 @@ const daikin = {
         {
           name: "Daikin AC Split 0.7 PK Alpha Inverter",
           desc: "AC split standar dari Daikin 3/4 PK, pendinginan handal untuk ruangan sedang.",
-          price: "Rp 6.900.000",
-          oldPrice: "Rp 7.000.000",
+          price: "Rp 7.200.000",
+          oldPrice: "Rp 7.300.000",
           imgList: "img/daikin/ftkh.webp", // Image for list view
           imgDetail: "img/daikin/Alpha.png", // Image for detail view
           features: [
@@ -265,7 +265,7 @@ const daikin = {
         {
           name: "Daikin AC Split 1 PK Alpha Inverter",
           desc: "AC split standar dari Daikin 1 PK, pendinginan handal untuk ruangan sedang.",
-          price: "Rp 7.200.000",
+          price: "Rp 7.500.000",
           oldPrice: "Rp 7.350.000",
           imgList: "img/daikin/ftkh.webp", // Image for list view
           imgDetail: "img/daikin/Alpha.png", // Image for detail view
@@ -287,7 +287,7 @@ const daikin = {
         {
           name: "Daikin AC Split 1.5 PK Alpha Inverter",
           desc: "AC split standar dari Daikin 1.5 PK, pendinginan handal untuk ruangan sedang.",
-          price: "Rp 9.100.000",
+          price: "Rp 9.150.000",
           oldPrice: "Rp 9.050.000",
           imgList: "img/daikin/ftkh.webp", // Image for list view
           imgDetail: "img/daikin/Alpha.png", // Image for detail view
@@ -309,7 +309,7 @@ const daikin = {
         {
           name: "Daikin AC Split 2 PK Alpha Inverter",
           desc: "AC split standar dari Daikin 2 PK, pendinginan handal untuk ruangan Besar.",
-          price: "Rp 11.800.000",
+          price: "Rp 11.850.000",
           oldPrice: "Rp 11.750.000",
           imgList: "img/daikin/ftkh.webp", // Image for list view
           imgDetail: "img/daikin/Alpha.png", // Image for detail view
