@@ -8,8 +8,8 @@ const flife = {
         {
           name: "Flife AC Split 0.5 PK Standar",
           desc: "AC split standar Fife 1/2 PK, pendinginan efektif dan tahan lama.",
-          price: "Rp 3.400.000",
-          oldPrice: "Rp 3.500.000",
+          price: "Rp 3.450.000",
+          oldPrice: "Rp 3.550.000",
           imgList: "img/flife/Floo.png", // Image for list view
           imgDetail: "img/flife/d.fmoo2.jpeg", // Image for detail view
           features: [
@@ -30,7 +30,7 @@ const flife = {
         {
           name: "Flife AC Split 0.7 PK Standar",
           desc: "AC split standar Fife 3/4 PK, pendinginan efektif and tahan lama.",
-          price: "Rp 3.850.000",
+          price: "Rp 3.900.000",
           oldPrice: "Rp 3.950.000",
           imgList: "img/flife/Floo.png", // Image for list view
           imgDetail: "img/flife/d.fmoo2.jpeg", // Image for detail view
@@ -52,8 +52,8 @@ const flife = {
         {
           name: "Flife AC Split 1 PK Standar",
           desc: "AC split standar Fife 1 PK, pendinginan efektif dan tahan lama.",
-          price: "Rp 3.950.000",
-          oldPrice: "Rp 4.050.000",
+          price: "Rp 4.000.000",
+          oldPrice: "Rp 4.150.000",
           imgList: "img/flife/Floo.png", // Image for list view
           imgDetail: "img/flife/d.fmoo2.jpeg", // Image for detail view
           features: [
@@ -74,8 +74,8 @@ const flife = {
         {
           name: "Flife AC Split 1.5 PK Standar",
           desc: "AC split standar Fife 1.5 PK, pendinginan efektif dan tahan lama.",
-          price: "Rp 5.200.000",
-          oldPrice: "Rp 5.300.000",
+          price: "Rp 5.300.000",
+          oldPrice: "Rp 5.200.000",
           imgList: "img/flife/Floo.png", // Image for list view
           imgDetail: "img/flife/d.fmoo2.jpeg", // Image for detail view
           features: [
@@ -96,8 +96,8 @@ const flife = {
         {
           name: "Flife AC Split 2 PK Standar",
           desc: "AC split standar Fife 2 PK, pendinginan efektif dan tahan lama.",
-          price: "Rp 6.700.000",
-          oldPrice: "Rp 6.800.000",
+          price: "Rp 6.750.000",
+          oldPrice: "Rp 6.700.000",
           imgList: "img/flife/Floo.png", // Image for list view
           imgDetail: "img/flife/d.fmoo2.jpeg", // Image for detail view
           features: [
